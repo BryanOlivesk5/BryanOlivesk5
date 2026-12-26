@@ -3,8 +3,6 @@
 **Bryan Oliveira**  
 `>_ Analista de Sistemas`
 
-`[ ● SYSTEM ONLINE ]`
-
 </div>
 
 #### `>_ System Profile`
@@ -56,11 +54,3 @@ Atuo com análise de sistemas e desenvolvimento de software. Tenho conhecimento 
 ---
 
 <div align="center">
-
-`[ ● SYSTEM ONLINE ]`
-
-`BRYAN OLIVEIRA / SYSTEMS ANALYST`
-
-`>_ END OF TRANSMISSION`
-
-</div>
