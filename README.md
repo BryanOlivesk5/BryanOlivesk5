@@ -6,7 +6,7 @@ Olá! Sou o **Bryan Oliveira**, desenvolvedor com foco e habilidades em **Front-
 
 ### Conecte-se comigo
 
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/bryan-olivesk/)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
 [![Instagram](https://shields.io)](https://instagram.com)
 [![Gmail](https://shields.io)](mailto:bryan98souza@gmail.com)
 
