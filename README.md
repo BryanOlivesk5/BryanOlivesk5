@@ -1,16 +1,37 @@
-## Hi there 👋
+### Sobre mim
 
-<!--
-**BryanOlivesk5/BryanOlivesk5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Olá! Sou o **Bryan Oliveira**, desenvolvedor com foco e habilidades em **Front-end**, **Back-end** e **Full Stack**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Conecte-se comigo
+
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/bryan-olivesk/)
+[![Instagram](https://shields.io)](https://instagram.com)
+[![Gmail](https://shields.io)](mailto:bryan98souza@gmail.com)
+
+---
+
+### Tecnologias e Ferramentas
+
+**Linguagens**
+<br>
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![TypeScript](https://shields.io)
+![Python](https://shields.io)
+![Java](https://shields.io)
+
+**Front-end & Back-end**
+<br>
+![React](https://shields.io)
+![Node.js](https://shields.io)
+![Flask](https://shields.io)
+![Django](https://shields.io)
+
+**Bancos de Dados**
+<br>
+![SQL](https://shields.io)
+![MySQL](https://shields.io)
+![PostgreSQL](https://shields.io)
