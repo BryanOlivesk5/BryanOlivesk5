@@ -1,20 +1,8 @@
-<div align="center">
-
-**SYSTEMS ANALYST | SOFTWARE ENGINEERING**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bryan98souza@gmail.com)
-
-</div>
-
----
-
-### Sobre mim
-
 Analista de Sistemas com foco em desenvolvimento de software e soluções tecnológicas.
 
 Possuo conhecimento em arquitetura de sistemas, desenvolvimento Front-end e Back-end, engenharia de software e construção de aplicações eficientes e escaláveis.
+
+---
 
 ### Tecnologias e Ferramentas
 
