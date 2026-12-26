@@ -7,6 +7,8 @@
 
 </div>
 
+### `>_ System Profile`
+
 ```text
 ┌─ SYSTEM PROFILE ────────────────────────────────────
 │ USER                Bryan Oliveira
@@ -14,21 +16,8 @@
 │ FOCUS               Desenvolvimento de software
 │                     Arquitetura de sistemas
 │                     Front-end e Back-end
-├─ TECH STACK ────────────────────────────────────────
-│ WEB                 HTML, CSS, JavaScript, TypeScript
-│ LANGUAGES           Python, Java
-│ FRAMEWORKS          React, Django, Flask
-│ RUNTIME             Node.js
-│ DATABASES           MySQL, PostgreSQL
-│ SYSTEMS             Windows, Linux Mint, Ubuntu, Fedora
 └─ STATUS             PROFILE ONLINE
 ```
-
-### `>_ Sobre mim`
-
-Atuo com análise de sistemas e desenvolvimento de software. Tenho conhecimento em arquitetura de sistemas, desenvolvimento front-end e back-end e engenharia de software, com foco em aplicações eficientes e escaláveis.
-
-### `>_ Tecnologias`
 
 #### `01 / Linguagens e Web`
 
@@ -57,6 +46,12 @@ Atuo com análise de sistemas e desenvolvimento de software. Tenho conhecimento 
 ![Linux Mint](https://img.shields.io/badge/Linux_Mint-101810?style=flat-square&logo=linuxmint&logoColor=39ff78)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-101810?style=flat-square&logo=ubuntu&logoColor=39ff78)
 ![Fedora](https://img.shields.io/badge/Fedora-101810?style=flat-square&logo=fedora&logoColor=39ff78)
+
+---
+
+### `>_ Sobre mim`
+
+Atuo com análise de sistemas e desenvolvimento de software. Tenho conhecimento em arquitetura de sistemas, desenvolvimento front-end e back-end e engenharia de software, com foco em aplicações eficientes e escaláveis.
 
 ---
 
