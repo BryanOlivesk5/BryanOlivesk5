@@ -1,4 +1,4 @@
-<div align="left">
+<div align="center">
 
 **Bryan Oliveira**  
 `>_ Analista de Sistemas`
@@ -7,7 +7,7 @@
 
 </div>
 
-### `>_ System Profile`
+#### `>_ System Profile`
 
 ```text
 ┌─ SYSTEM PROFILE ────────────────────────────────────
@@ -42,7 +42,7 @@
 
 #### `04 / Sistemas Operacionais`
 
-![Windows](https://img.shields.io/badge/Windows-101810?style=flat-square&logo=windows&logoColor=39ff78)
+![Windows](https://img.shields.io/badge/Windows-101810?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzM5ZmY3OCIgZD0iTTEgM2gxMHY4SDF6IE0xMyAzaDEwdjhIMTN6IE0xIDEzaDEwdjhIMXogTTEzIDEzaDEwdjhIMTN6Ii8+PC9zdmc+)
 ![Linux Mint](https://img.shields.io/badge/Linux_Mint-101810?style=flat-square&logo=linuxmint&logoColor=39ff78)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-101810?style=flat-square&logo=ubuntu&logoColor=39ff78)
 ![Fedora](https://img.shields.io/badge/Fedora-101810?style=flat-square&logo=fedora&logoColor=39ff78)
@@ -55,3 +55,12 @@ Atuo com análise de sistemas e desenvolvimento de software. Tenho conhecimento 
 
 ---
 
+<div align="center">
+
+`[ ● SYSTEM ONLINE ]`
+
+`BRYAN OLIVEIRA / SYSTEMS ANALYST`
+
+`>_ END OF TRANSMISSION`
+
+</div>
